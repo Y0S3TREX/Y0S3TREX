@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="78" viewBox="0 0 344 78" role="img" aria-labelledby="title desc">
+<title id="title">HACKERONE: y0s3trex</title><desc id="desc">Open the HACKERONE profile for y0s3trex.</desc>
+<rect x="1" y="1" width="342" height="76" rx="11" fill="#070d0a" stroke="#203d2b" stroke-width="2"/>
+<rect x="16" y="17" width="44" height="44" rx="8" fill="#16321e"/>
+<text x="38" y="45" text-anchor="middle" fill="#a8ff60" font-family="monospace" font-weight="700" font-size="24">h1</text>
+<text x="77" y="33" fill="#ebf6ef" font-family="monospace" font-weight="700" font-size="16" letter-spacing="1.1">HACKERONE</text>
+<text x="77" y="56" fill="#8dada0" font-family="monospace" font-size="14">y0s3trex</text>
+<path d="M304 30h11v11m-14 3 14-14" stroke="#a8ff60" stroke-width="2" fill="none"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="Green signal divider">
+<defs><linearGradient id="g"><stop stop-color="#4de8a0" stop-opacity="0"/><stop offset=".5" stop-color="#a8ff60"/><stop offset="1" stop-color="#4de8a0" stop-opacity="0"/></linearGradient></defs>
+<style>@media (prefers-reduced-motion: reduce){.moving{display:none}}</style>
+<path d="M0 14h1200" stroke="#21412d"/><path d="M0 14h1200" stroke="url(#g)" opacity=".28"/>
+<g class="moving"><rect x="-180" y="13" width="180" height="2" fill="url(#g)"><animateTransform attributeName="transform" type="translate" from="0 0" to="1560 0" dur="7s" repeatCount="indefinite"/></rect></g>
+<path d="m591 14 9-6 9 6-9 6z" fill="#a8ff60"/>
+</svg>

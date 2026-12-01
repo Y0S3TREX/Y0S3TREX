@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="156" viewBox="0 0 1200 156" role="img" aria-labelledby="t d">
+<title id="t">Stay curious. Stay friendly.</title><desc id="d">End of transmission. Y0S3TREX, Bug Hunter and Friendly Hacker.</desc>
+<style>@media (prefers-reduced-motion: reduce){.beam{display:none}}</style>
+<rect x="1" y="1" width="1198" height="154" rx="13" fill="#070d0a" stroke="#203d2b" stroke-width="2"/>
+<g fill="#a8ff60"><path d="M35 54h8v8h-8zm16 0h8v8h-8zm16 0h8v8h-8zM35 70h8v8h-8zm32 0h8v8h-8zM43 86h24v8H43z"/></g>
+<text x="109" y="70" fill="#ebf6ef" font-family="monospace" font-weight="700" font-size="29" letter-spacing="1">STAY CURIOUS. STAY FRIENDLY.</text>
+<text x="111" y="107" fill="#8dada0" font-family="monospace" font-size="15" letter-spacing="1.2">END OF TRANSMISSION / Y0S3TREX</text>
+<path d="M1006 78h31l12-16 18 32 13-16h77" stroke="#a8ff60" fill="none" stroke-width="2" opacity=".55"/>
+<circle class="beam" cx="1146" cy="78" r="4" fill="#a8ff60"><animate attributeName="opacity" values="1;.25;1" dur="3.6s" repeatCount="indefinite"/></circle>
+</svg>
